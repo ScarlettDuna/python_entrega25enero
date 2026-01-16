@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+vendor/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Entorno
+.env
+.env.*
+
+# Logs / basura
+*.log
+*.tmp
+*.cache
+
+# Sistema
+.DS_Store
+Thumbs.db
